@@ -105,7 +105,7 @@ Lists all primes up to 10,000 with an odd-only sieve, then prints the count and 
 
 ## 5. Collatz conjecture
 
-Option 1 shows the hailstone sequence for a start number. Option 2 finds the start below a limit with the longest chain, using memoization.
+Shows the hailstone sequence for a start number. Finds the start below a limit with the longest chain, using memoization.
 
 ```basic
 10 PRINT"COLLATZ CONJECTURE"
